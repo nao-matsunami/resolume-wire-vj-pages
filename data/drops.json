@@ -1,0 +1,29 @@
+{
+  "sources": [
+    {
+      "label": "Resolume Wire",
+      "url": "https://resolume.com/index.php/software/wire",
+      "note": "WireはArena/Avenue用のSource、Effect、Blend modeを作るノードベースのパッチ環境。ISF shaderも扱える。"
+    },
+    {
+      "label": "Wire Introduction",
+      "url": "https://www.resolume.com/support/en/wire-introduction",
+      "note": "WireパッチはArena/Avenueで実行でき、スライダー、色、トリガー、MIDI、OSC、FFTなどの入力を公開できる。"
+    },
+    {
+      "label": "Patch Compatibility",
+      "url": "https://www.resolume.com/support/en/patch-compatibility",
+      "note": "compiled patchは.wiredと.cwiredで配布でき、コンパイル済みなら利用者がWireライセンスを持っていなくてもArena/Avenueで実行できる。"
+    }
+  ],
+  "drops": [
+    {
+      "date": "2026-08-19",
+      "title": "Wire ISF Node Pulse",
+      "loopSeconds": 16,
+      "palette": [0.28, 0.9, 1.0, 1.0, 0.44, 0.27],
+      "copy": "Resolume Wire VJ Siteの最初のフレーム。ISFノード、Transport、FFT、公開パラメータを想定した、Arena/Avenue用のSourceパッチ素材。",
+      "why": "WireはFFGLとは違い、Resolume純正のノードベース環境でSource/Effect/Mixerを作れる。ISFシェーダーもノードとして扱えるため、シェーダー表現とArena/Avenue用GUIをまとめて販売用パッチにしやすい。"
+    }
+  ]
+}
